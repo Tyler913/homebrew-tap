@@ -1,11 +1,11 @@
 cask "opentypeless" do
   arch arm: "arm64", intel: "x64"
 
-  version "2.14.1"
-  sha256 arm:   "a1a6a937eda86df6669d1c1eaecd36038776059aa4e3579bcd8c75231978585f",
-         intel: "4d76007c2ecd17a5047bda6ff64466f362dc6a91f01e64f82d4c5d028a5e0058"
+  version "2.15.0"
+  sha256 arm:   "5c8d600155012c878f907e6f6a0beae2027b95aea01d85e5d36f699b35d8fbcf",
+         intel: "e9142a9dc756be2ec64e7adaeaad43726f90cf170379d9a5b4fcffa1f529d036"
 
-  url "https://github.com/Tyler913/OpenTypeless/releases/download/2.14.1/OpenTypeless-#{version}-macOS-#{arch}.zip"
+  url "https://github.com/Tyler913/OpenTypeless/releases/download/2.15.0/OpenTypeless-#{version}-macOS-#{arch}.zip"
   name "OpenTypeless"
   desc "Voice typing: hold a key, talk, and cleaned-up text is pasted at the cursor"
   homepage "https://github.com/Tyler913/OpenTypeless"
